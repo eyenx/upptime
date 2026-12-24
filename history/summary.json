@@ -13,7 +13,7 @@
     "time": 633,
     "timeDay": 682,
     "timeWeek": 619,
-    "timeMonth": 629,
+    "timeMonth": 627,
     "timeYear": 627,
     "dailyMinutesDown": {
       "2026-04-04": 172,
@@ -39,7 +39,7 @@
     "time": 810,
     "timeDay": 696,
     "timeWeek": 761,
-    "timeMonth": 790,
+    "timeMonth": 786,
     "timeYear": 810,
     "dailyMinutesDown": {
       "2026-02-13": 16,
@@ -62,7 +62,7 @@
     "time": 956,
     "timeDay": 976,
     "timeWeek": 940,
-    "timeMonth": 930,
+    "timeMonth": 921,
     "timeYear": 956,
     "dailyMinutesDown": {
       "2026-10-17": 27
@@ -82,7 +82,7 @@
     "time": 760,
     "timeDay": 761,
     "timeWeek": 691,
-    "timeMonth": 719,
+    "timeMonth": 717,
     "timeYear": 744,
     "dailyMinutesDown": {
       "2026-02-13": 16,
@@ -106,7 +106,7 @@
     "time": 712,
     "timeDay": 802,
     "timeWeek": 669,
-    "timeMonth": 725,
+    "timeMonth": 721,
     "timeYear": 717,
     "dailyMinutesDown": {
       "2026-03-19": 490,
@@ -136,7 +136,7 @@
     "time": 989,
     "timeDay": 734,
     "timeWeek": 740,
-    "timeMonth": 718,
+    "timeMonth": 720,
     "timeYear": 1044,
     "dailyMinutesDown": {
       "2026-04-04": 172,
@@ -165,7 +165,7 @@
     "time": 1086,
     "timeDay": 1419,
     "timeWeek": 1277,
-    "timeMonth": 1291,
+    "timeMonth": 1286,
     "timeYear": 1127,
     "dailyMinutesDown": {
       "2026-02-13": 16,
@@ -190,11 +190,11 @@
     "url": "$SITE_IMMICH",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "immich",
-    "status": "up",
+    "status": "down",
     "uptime": "97.99%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "93.14%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "93.12%",
     "uptimeYear": "97.19%",
     "time": 804,
     "timeDay": 914,
@@ -217,7 +217,8 @@
       "2026-08-21": 22,
       "2026-11-26": 1381,
       "2026-11-25": 1440,
-      "2026-11-24": 184
+      "2026-11-24": 184,
+      "2026-12-24": 10
     }
   },
   {
@@ -225,16 +226,16 @@
     "url": "$SITE_JELLYFIN",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "jellyfin",
-    "status": "up",
+    "status": "down",
     "uptime": "98.16%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "93.16%",
     "uptimeYear": "97.19%",
     "time": 1124,
     "timeDay": 1366,
     "timeWeek": 1243,
-    "timeMonth": 1251,
+    "timeMonth": 1252,
     "timeYear": 1156,
     "dailyMinutesDown": {
       "2026-02-13": 16,
@@ -252,7 +253,8 @@
       "2026-08-21": 17,
       "2026-11-26": 1381,
       "2026-11-25": 1440,
-      "2026-11-24": 174
+      "2026-11-24": 174,
+      "2026-12-24": 1
     }
   },
   {
@@ -287,7 +289,7 @@
     "time": 124,
     "timeDay": 121,
     "timeWeek": 115,
-    "timeMonth": 125,
+    "timeMonth": 124,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2026-09-21": 346,

@@ -4,13 +4,13 @@
     "url": "https://eyenx.ch",
     "icon": "https://icons.duckduckgo.com/ip3/eyenx.ch.ico",
     "slug": "blog",
-    "status": "up",
+    "status": "down",
     "uptime": "99.94%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.83%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.72%",
-    "time": 631,
+    "time": 632,
     "timeDay": 625,
     "timeWeek": 640,
     "timeMonth": 607,
@@ -22,7 +22,8 @@
       "2026-04-25": 180,
       "2026-05-02": 240,
       "2026-05-09": 118,
-      "2026-05-16": 437
+      "2026-05-16": 437,
+      "2026-12-29": 2
     }
   },
   {
@@ -53,19 +54,20 @@
     "url": "$SITE_FS",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "file-stash",
-    "status": "up",
+    "status": "down",
     "uptime": "99.97%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.84%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.97%",
-    "time": 957,
-    "timeDay": 1273,
-    "timeWeek": 974,
-    "timeMonth": 922,
-    "timeYear": 957,
+    "time": 953,
+    "timeDay": 954,
+    "timeWeek": 931,
+    "timeMonth": 913,
+    "timeYear": 953,
     "dailyMinutesDown": {
-      "2026-10-17": 27
+      "2026-10-17": 27,
+      "2026-12-29": 2
     }
   },
   {
@@ -97,13 +99,13 @@
     "url": "$SITE_MAIL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail",
-    "status": "up",
+    "status": "down",
     "uptime": "99.87%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.85%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.45%",
-    "time": 712,
+    "time": 713,
     "timeDay": 813,
     "timeWeek": 721,
     "timeMonth": 698,
@@ -119,7 +121,8 @@
       "2026-04-25": 180,
       "2026-05-02": 240,
       "2026-05-09": 200,
-      "2026-05-16": 437
+      "2026-05-16": 437,
+      "2026-12-29": 2
     }
   },
   {
@@ -280,10 +283,10 @@
     "url": "$TCP_MAIL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-465",
-    "status": "up",
+    "status": "down",
     "uptime": "99.60%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.87%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.60%",
     "time": 123,
@@ -293,7 +296,8 @@
     "timeYear": 123,
     "dailyMinutesDown": {
       "2026-09-21": 346,
-      "2026-09-20": 229
+      "2026-09-20": 229,
+      "2026-12-29": 2
     }
   },
   {
@@ -301,10 +305,10 @@
     "url": "$TCP_MAIL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-587",
-    "status": "up",
+    "status": "down",
     "uptime": "99.60%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.89%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.60%",
     "time": 124,
@@ -314,7 +318,8 @@
     "timeYear": 124,
     "dailyMinutesDown": {
       "2026-09-21": 346,
-      "2026-09-20": 229
+      "2026-09-20": 229,
+      "2026-12-29": 2
     }
   },
   {
@@ -322,10 +327,10 @@
     "url": "$TCP_MAIL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-993",
-    "status": "up",
+    "status": "down",
     "uptime": "99.60%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.60%",
     "time": 124,
@@ -335,7 +340,8 @@
     "timeYear": 124,
     "dailyMinutesDown": {
       "2026-09-21": 346,
-      "2026-09-20": 229
+      "2026-09-20": 229,
+      "2026-12-29": 1
     }
   },
   {
@@ -343,10 +349,10 @@
     "url": "$TCP_MAIL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-995",
-    "status": "up",
+    "status": "down",
     "uptime": "99.60%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.60%",
     "time": 124,
@@ -356,7 +362,8 @@
     "timeYear": 124,
     "dailyMinutesDown": {
       "2026-09-21": 346,
-      "2026-09-20": 228
+      "2026-09-20": 228,
+      "2026-12-29": 1
     }
   }
 ]
